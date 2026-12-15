@@ -1,10 +1,10 @@
 /* Service worker: chạy ngoại tuyến + kích hoạt bản cập nhật do người dùng chọn.
  *
- * KHI PHÁT HÀNH BẢN MỚI: chỉ cần đổi VERSION bên dưới (ví dụ "1.0.0" -> "1.0.1").
+ * KHI PHÁT HÀNH BẢN MỚI: chỉ cần đổi VERSION bên dưới (ví dụ "1.0.1" -> "1.0.2").
  * Số này đồng thời là: tên cache, số phiên bản hiển thị ở chân trang
  * và số phiên bản trong thông báo cập nhật.
  */
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 
 const CACHE_PREFIX = "lich-van-nien-";
 const CACHE_NAME = CACHE_PREFIX + "v" + VERSION;
@@ -19,6 +19,7 @@ const APP_SHELL = [
   "./data-min.json",
   "./pwa.css",
   "./pwa-register.js",
+  "./pwa-install.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

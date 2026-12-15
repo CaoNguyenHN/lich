@@ -36,3 +36,39 @@
 .app-update__status[data-kind="ok"] { color: #15803d; }
 .app-update__status[data-kind="warn"] { color: #b45309; }
 .app-update__status[data-kind="error"] { color: #b91c1c; }
+
+/* Nút cài đặt + hộp hướng dẫn */
+.app-install { margin: 10px 0 0; }
+.app-install[hidden] { display: none !important; }
+.app-install__btn {
+    border: 0; border-radius: 999px; padding: 11px 22px; min-height: 44px;
+    font: inherit; font-weight: 800; color: #fff; cursor: pointer;
+    background: linear-gradient(135deg, #52b788 0%, #2d6a4f 100%);
+    box-shadow: 0 4px 14px rgba(45,106,79,.35);
+}
+.app-install__btn:hover { filter: brightness(1.06); }
+.app-install__btn:focus-visible, .app-update__check:focus-visible, .pwa-modal__close:focus-visible {
+    outline: 3px solid #ffd700; outline-offset: 2px;
+}
+body.pwa-modal-open { overflow: hidden; }
+.pwa-modal {
+    position: fixed; inset: 0; z-index: 10001; display: flex; align-items: center; justify-content: center;
+    padding: 16px; background: rgba(15,23,42,.55);
+    font-family: -apple-system, system-ui, "Segoe UI", Arial, sans-serif;
+}
+.pwa-modal[hidden] { display: none !important; }
+.pwa-modal__card {
+    width: 100%; max-width: 440px; max-height: 90vh; overflow-y: auto; text-align: left;
+    background: #fff; color: #0f172a; border-radius: 18px; padding: 22px 20px;
+    box-shadow: 0 20px 60px rgba(15,23,42,.35); font-size: 15px; line-height: 1.55;
+}
+.pwa-modal__title { margin: 0 0 10px; font-size: 20px; color: #1b4332; }
+.pwa-modal__steps { margin: 8px 0 12px; padding-left: 22px; }
+.pwa-modal__steps li { margin-bottom: 8px; }
+.pwa-modal__icon { vertical-align: -4px; color: #2d6a4f; }
+.pwa-modal__hint { font-size: 13px; color: #475569; margin: 0 0 14px; }
+.pwa-modal__warn { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: 10px 12px; margin: 0 0 12px; }
+.pwa-modal__close {
+    width: 100%; min-height: 44px; border: 0; border-radius: 12px; margin-top: 6px;
+    font: inherit; font-weight: 800; background: #2d6a4f; color: #fff; cursor: pointer;
+}

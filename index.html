@@ -88,10 +88,46 @@
     <span class="site-footer__separator">·</span>
     <a href="https://caonguyenhn.github.io/lich-dai-su/" target="_blank" rel="noopener noreferrer"><strong>Lịch Đại Sự</strong></a></p>
     <p>Website được phát triển nhằm cung cấp lịch âm – dương, ngày tốt xấu, sao tốt xấu chính xác và miễn phí cho người dùng.</p>
+    <p class="app-install" id="pwa-install-box" hidden>
+      <button type="button" class="app-install__btn" id="pwa-install">📲 Cài đặt ứng dụng</button>
+    </p>
     <p class="app-update">Phiên bản <span id="app-version">…</span> ·
       <button type="button" class="app-update__check" id="pwa-check-update">Kiểm tra cập nhật</button></p>
     <p class="app-update__status" id="pwa-check-status" role="status" aria-live="polite"></p>
   </footer>
+
+  <!-- ======= HƯỚNG DẪN CÀI ĐẶT (PWA) ======= -->
+  <div id="pwa-install-dialog" class="pwa-modal" role="dialog" aria-modal="true" aria-labelledby="pwa-install-title" hidden>
+    <div class="pwa-modal__card">
+      <h2 class="pwa-modal__title" id="pwa-install-title">Cài đặt ứng dụng</h2>
+
+      <div id="pwa-install-inapp" hidden>
+        <p class="pwa-modal__warn"><strong>Bạn đang mở trang trong ứng dụng khác (Zalo, Facebook, ...).</strong>
+          Trình duyệt này không cho cài đặt. Hãy chạm nút <strong>⋯</strong> hoặc <strong>⋮</strong> ở góc màn hình,
+          chọn <strong>“Mở bằng trình duyệt”</strong> (Safari hoặc Chrome), rồi bấm lại nút “Cài đặt ứng dụng”.</p>
+      </div>
+
+      <div id="pwa-install-ios" hidden>
+        <p>Trên iPhone/iPad, hãy cài theo các bước sau:</p>
+        <ol class="pwa-modal__steps">
+          <li>Mở trang này bằng <strong>Safari</strong>.</li>
+          <li>Chạm nút <strong>Chia sẻ</strong>
+            <svg class="pwa-modal__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12M12 3l-4 4M12 3l4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            (iPhone: thanh dưới màn hình; iPad: thanh trên).</li>
+          <li>Kéo xuống và chọn <strong>“Thêm vào MH chính”</strong> (Add to Home Screen).</li>
+          <li>Chạm <strong>Thêm</strong> ở góc trên bên phải.</li>
+        </ol>
+        <p class="pwa-modal__hint">Biểu tượng “Lịch Vạn Niên” sẽ xuất hiện trên màn hình chính và dùng được cả khi không có Internet.
+          Nếu không thấy mục “Thêm vào MH chính” khi dùng Chrome/Firefox, hãy mở trang bằng Safari.</p>
+      </div>
+
+      <div id="pwa-install-done" hidden>
+        <p><strong>Đã cài đặt thành công.</strong> Bạn có thể mở “Lịch Vạn Niên” từ màn hình chính hoặc danh sách ứng dụng.</p>
+      </div>
+
+      <button type="button" class="pwa-modal__close" id="pwa-install-close">Đã hiểu</button>
+    </div>
+  </div>
 
   <!-- ======= THÔNG BÁO CẬP NHẬT (PWA) ======= -->
   <aside id="pwa-update-toast" class="update-toast" role="status" aria-live="polite" hidden>
@@ -105,6 +141,7 @@
     </div>
   </aside>
 
+  <script src="pwa-install.js" defer></script>
   <script src="pwa-register.js" defer></script>
 
 </body>

@@ -1,0 +1,38 @@
+/* PWA: thông báo cập nhật + phiên bản/nút kiểm tra ở chân trang */
+.update-toast {
+    position: fixed; z-index: 10000; left: 16px; right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    max-width: 560px; margin: 0 auto; padding: 16px;
+    background: #fff; color: #0f172a; border: 1px solid #b7e4c7;
+    border-radius: 16px; box-shadow: 0 12px 40px rgba(15,23,42,.22);
+    display: flex; align-items: center; gap: 14px;
+    font-family: -apple-system, system-ui, "Segoe UI", Arial, sans-serif; font-size: 14px;
+}
+.update-toast[hidden] { display: none !important; }
+.update-toast__copy { flex: 1; min-width: 0; }
+.update-toast__title { font-weight: 800; margin-bottom: 3px; }
+.update-toast__desc { color: #475569; font-size: 13px; }
+.update-toast__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.update-toast button {
+    min-height: 40px; border: 0; border-radius: 10px; padding: 8px 12px;
+    font: inherit; font-weight: 800; cursor: pointer;
+}
+.update-toast__apply { background: #2d6a4f; color: #fff; }
+.update-toast__apply:disabled { opacity: .7; cursor: progress; }
+.update-toast__later { background: #e8f5ee; color: #1b4332; }
+@media (max-width: 420px) {
+    .update-toast { align-items: flex-start; flex-direction: column; }
+    .update-toast__actions { width: 100%; }
+    .update-toast__actions button { flex: 1; }
+}
+
+.app-update { margin: 6px 0 0; }
+.app-update__check {
+    background: none; border: 0; padding: 4px 2px; font: inherit; font-weight: 700;
+    color: #2d6a4f; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+.app-update__check:disabled { opacity: .6; cursor: progress; text-decoration: none; }
+.app-update__status { min-height: 1.4em; margin: 2px 0 0; font-size: 13px; color: #475569; }
+.app-update__status[data-kind="ok"] { color: #15803d; }
+.app-update__status[data-kind="warn"] { color: #b45309; }
+.app-update__status[data-kind="error"] { color: #b91c1c; }

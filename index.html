@@ -43,8 +43,20 @@
   }
   </script>
 
+  <!-- ========== PWA ========== -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2d6a4f">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Lịch Vạn Niên">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
   <!-- ========== STYLE LỊCH ========= -->
   <link rel="stylesheet" href="jquery.amlich.css">
+  <link rel="stylesheet" href="pwa.css">
 </head>
 <body>
 
@@ -76,7 +88,24 @@
     <span class="site-footer__separator">·</span>
     <a href="https://caonguyenhn.github.io/lich-dai-su/" target="_blank" rel="noopener noreferrer"><strong>Lịch Đại Sự</strong></a></p>
     <p>Website được phát triển nhằm cung cấp lịch âm – dương, ngày tốt xấu, sao tốt xấu chính xác và miễn phí cho người dùng.</p>
+    <p class="app-update">Phiên bản <span id="app-version">…</span> ·
+      <button type="button" class="app-update__check" id="pwa-check-update">Kiểm tra cập nhật</button></p>
+    <p class="app-update__status" id="pwa-check-status" role="status" aria-live="polite"></p>
   </footer>
+
+  <!-- ======= THÔNG BÁO CẬP NHẬT (PWA) ======= -->
+  <aside id="pwa-update-toast" class="update-toast" role="status" aria-live="polite" hidden>
+    <div class="update-toast__copy">
+      <div class="update-toast__title">Có phiên bản mới</div>
+      <div class="update-toast__desc" id="pwa-update-desc">Bản cập nhật đã được tải về. Cập nhật để sử dụng phiên bản mới nhất.</div>
+    </div>
+    <div class="update-toast__actions">
+      <button type="button" class="update-toast__apply" id="pwa-update-now">Cập nhật ngay</button>
+      <button type="button" class="update-toast__later" id="pwa-update-later">Để sau</button>
+    </div>
+  </aside>
+
+  <script src="pwa-register.js" defer></script>
 
 </body>
 </html>

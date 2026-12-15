@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Lịch Vạn Niên – Xem Ngày Tốt Xấu",
+  "short_name": "Lịch Vạn Niên",
+  "description": "Lịch âm dương, ngày tốt xấu, sao tốt sao xấu, giờ hoàng đạo. Dùng được cả khi không có Internet.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f5f9",
+  "theme_color": "#2d6a4f",
+  "categories": ["utilities", "lifestyle"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
